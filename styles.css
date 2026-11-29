@@ -1,0 +1,27 @@
+body { font-family: system-ui, sans-serif; background: #111; color: #eee; margin: 0; padding: 12px; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 1.4rem; }
+#status { font-size: 0.85rem; opacity: 0.8; }
+#status .missing { color: #f66; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+.controls label { display: flex; align-items: center; gap: 4px; font-size: 0.85rem; }
+.controls input, .controls select, .controls button { background: #222; color: #eee; border: 1px solid #444; padding: 4px 8px; border-radius: 4px; }
+.controls button { cursor: pointer; }
+.controls button.secondary { background: #333; }
+#playhead-wrap { height: 6px; background: #333; margin: 8px 0; position: relative; border-radius: 3px; }
+#playhead { position: absolute; top: 0; left: 0; width: 2px; height: 100%; background: #6cf; }
+#grids { display: flex; flex-direction: column; gap: 8px; }
+.chair { background: #1a1a1a; padding: 8px; border-radius: 6px; }
+.chair-header { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 6px; font-size: 0.85rem; }
+.steps { display: flex; gap: 2px; }
+.step { width: 22px; height: 22px; background: #333; border-radius: 2px; cursor: pointer; }
+.step.on { background: #6cf; }
+.step.current { outline: 2px solid #fc6; }
+#on-screen-keys { margin-top: 16px; }
+.keys-label { font-size: 0.75rem; opacity: 0.6; margin-bottom: 4px; }
+#keys { display: flex; gap: 2px; flex-wrap: wrap; }
+.key { width: 28px; height: 80px; background: #eee; color: #111; display: flex; align-items: flex-end; justify-content: center; font-size: 0.6rem; border-radius: 0 0 3px 3px; cursor: pointer; user-select: none; }
+.key.black { background: #333; color: #eee; height: 50px; margin: 0 -8px; z-index: 1; }
+.key.pressed { background: #6cf; }
+#tap-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 100; font-size: 1.2rem; cursor: pointer; }
+#punch { margin-top: 16px; font-size: 0.75rem; opacity: 0.6; line-height: 1.4; }
